@@ -1,6 +1,6 @@
 {
   "name": "hyoo_habhub",
-  "version": "0.0.20261225142357",
+  "version": "0.0.20261226135240",
   "exports": {
     "node": {
       "import": "./node.mjs",
